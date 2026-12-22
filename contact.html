@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact us | Patna Zoo</title>
+  <meta name="description" content="Contact and location for Patna Zoo.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&amp;family=Mukta:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="zoo.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="index.html">Patna Zoo</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="animals.html">Animals</a></li><li><a href="plants.html">Plants</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html" aria-current="page">Contact us</a></li></ul></nav>
+    <form class="search" role="search">
+      <label class="sr" for="search">Search this site</label>
+      <input type="search" id="search" placeholder="Search animals, pages" autocomplete="off">
+      <ul id="results" hidden></ul>
+    </form>
+  </header>
+  <main id="main">
+    <section class="band"><h1>Contact us</h1><p>Reach the zoo directly for tickets, school trips and notices.</p></section>
+    <section class="wrap split">
+      <div>
+        <dl>
+          <dt>Address</dt><dd>Sanjay Gandhi Biological Park, Nehru Path (Bailey Road), Rajbanshi Nagar, Patna, Bihar 800001</dd>
+          <dt>Phone</dt><dd><a href="tel:+916122217758">0612-2217758</a></dd>
+          <dt>Email</dt><dd><a href="mailto:patnazoobihar@gmail.com">patnazoobihar@gmail.com</a></dd>
+        </dl>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Sanjay+Gandhi+Biological+Park+Patna">Open in Google Maps</a>
+      </div>
+      <form id="message" class="card">
+        <label class="full">Your name<input name="name" required></label>
+        <label class="full">Message<textarea name="message" rows="5" required></textarea></label>
+        <button class="btn full">Write email to the zoo</button>
+        <p class="full">This opens your email app. You send it from there.</p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <div class="herd" aria-hidden="true"></div>
+    <div class="foot">
+      <p><strong>Patna Zoo</strong><br>Sanjay Gandhi Biological Park, Patna, Bihar</p>
+      <p>This is an unofficial project website. For tickets and notices, use the
+      <a href="https://patnazoo.bihar.gov.in">official zoo website</a>.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

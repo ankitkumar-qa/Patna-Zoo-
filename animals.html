@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animals | Patna Zoo</title>
+  <meta name="description" content="Some of the animals at Patna Zoo.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&amp;family=Mukta:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="zoo.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="index.html">Patna Zoo</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="animals.html" aria-current="page">Animals</a></li><li><a href="plants.html">Plants</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact us</a></li></ul></nav>
+    <form class="search" role="search">
+      <label class="sr" for="search">Search this site</label>
+      <input type="search" id="search" placeholder="Search animals, pages" autocomplete="off">
+      <ul id="results" hidden></ul>
+    </form>
+  </header>
+  <main id="main">
+    <section class="band"><h1>Animals</h1><p>Some of the residents to look for. Animals on display can change.</p></section>
+    <section class="wrap">
+      <div class="filters" role="group" aria-label="Filter animals">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="mammal" aria-pressed="false">Mammals</button>
+        <button type="button" data-filter="bird" aria-pressed="false">Birds</button>
+        <button type="button" data-filter="reptile" aria-pressed="false">Reptiles</button>
+      </div>
+      <ul class="list"><li data-group="mammal" id="indian-one-horned-rhinoceros"><h3>Indian one-horned rhinoceros</h3><p>A heavy, armour-skinned grazer. The zoo is known for breeding it.</p></li><li data-group="mammal" id="tiger"><h3>Tiger</h3><p>A solitary striped hunter, and India&#39;s national animal.</p></li><li data-group="mammal" id="leopard"><h3>Leopard</h3><p>A strong climber with a spotted coat.</p></li><li data-group="mammal" id="clouded-leopard"><h3>Clouded leopard</h3><p>A shy forest cat with large cloud-shaped markings.</p></li><li data-group="mammal" id="giraffe"><h3>Giraffe</h3><p>The tallest animal on land.</p></li><li data-group="mammal" id="zebra"><h3>Zebra</h3><p>Every zebra has its own stripe pattern.</p></li><li data-group="mammal" id="chimpanzee"><h3>Chimpanzee</h3><p>A clever, social ape that uses tools.</p></li><li data-group="mammal" id="wolf"><h3>Wolf</h3><p>A social hunter that lives in packs.</p></li><li data-group="bird" id="indian-peafowl"><h3>Indian peafowl</h3><p>India&#39;s national bird. The male fans a long, bright train.</p></li><li data-group="reptile" id="gharial"><h3>Gharial</h3><p>A fish-eating river reptile with a long, thin snout.</p></li></ul>
+    </section>
+  </main>
+  <footer>
+    <div class="herd" aria-hidden="true"></div>
+    <div class="foot">
+      <p><strong>Patna Zoo</strong><br>Sanjay Gandhi Biological Park, Patna, Bihar</p>
+      <p>This is an unofficial project website. For tickets and notices, use the
+      <a href="https://patnazoo.bihar.gov.in">official zoo website</a>.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

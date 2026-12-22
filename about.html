@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Patna Zoo</title>
+  <meta name="description" content="The history of Patna Zoo.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&amp;family=Mukta:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="zoo.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="index.html">Patna Zoo</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html" aria-current="page">About</a></li><li><a href="animals.html">Animals</a></li><li><a href="plants.html">Plants</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact us</a></li></ul></nav>
+    <form class="search" role="search">
+      <label class="sr" for="search">Search this site</label>
+      <input type="search" id="search" placeholder="Search animals, pages" autocomplete="off">
+      <ul id="results" hidden></ul>
+    </form>
+  </header>
+  <main id="main">
+    <section class="band"><h1>About the zoo</h1><p>A garden that grew into a biological park.</p></section>
+    <section class="wrap">
+      <ol class="timeline">
+        <li><b>1969</b><p>The park begins as a botanical garden on land from the Governor House campus.</p></li>
+        <li><b>1973</b><p>It opens to the public as a biological park, joining a zoo to the garden.</p></li>
+        <li><b>1983</b><p>The area is declared a protected forest.</p></li>
+        <li><b>Today</b><p>More than 800 animals of over 110 species live among trees, gardens and a lake.</p></li>
+      </ol>
+      <h2>Why it matters</h2>
+      <p>The zoo works on conservation and breeding, and helps visitors learn about wildlife. It also has a rescue unit, a library and a Nature Education Centre.</p>
+    </section>
+  </main>
+  <footer>
+    <div class="herd" aria-hidden="true"></div>
+    <div class="foot">
+      <p><strong>Patna Zoo</strong><br>Sanjay Gandhi Biological Park, Patna, Bihar</p>
+      <p>This is an unofficial project website. For tickets and notices, use the
+      <a href="https://patnazoo.bihar.gov.in">official zoo website</a>.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

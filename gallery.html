@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Patna Zoo</title>
+  <meta name="description" content="Photo gallery.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&amp;family=Mukta:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="zoo.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="index.html">Patna Zoo</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="animals.html">Animals</a></li><li><a href="plants.html">Plants</a></li><li><a href="gallery.html" aria-current="page">Gallery</a></li><li><a href="contact.html">Contact us</a></li></ul></nav>
+    <form class="search" role="search">
+      <label class="sr" for="search">Search this site</label>
+      <input type="search" id="search" placeholder="Search animals, pages" autocomplete="off">
+      <ul id="results" hidden></ul>
+    </form>
+  </header>
+  <main id="main">
+    <section class="band"><h1>Gallery</h1><p>Select a picture to see it larger.</p></section>
+    <section class="wrap gallery"><figure><button type="button" class="shot"><img src="elephant-111695.jpg" alt="Elephant throwing red dust over its back (stock photo)" width="1920" height="1280" loading="lazy"></button><figcaption>Elephant throwing red dust over its back (stock photo)</figcaption></figure><figure><button type="button" class="shot"><img src="nile-crocodile-245013.jpg" alt="Nile crocodile resting on sand (stock photo)" width="2576" height="1549" loading="lazy"></button><figcaption>Nile crocodile resting on sand (stock photo)</figcaption></figure><figure><button type="button" class="shot"><img src="jpg.webp" alt="The Patna Zoo sign" width="1200" height="900" loading="lazy"></button><figcaption>The Patna Zoo sign</figcaption></figure><figure><button type="button" class="shot"><img src="download.png" alt="Silhouettes of wild animals" width="399" height="126" loading="lazy"></button><figcaption>Silhouettes of wild animals</figcaption></figure></section>
+    <dialog id="viewer"><img alt=""><form method="dialog"><button class="btn">Close</button></form></dialog>
+  </main>
+  <footer>
+    <div class="herd" aria-hidden="true"></div>
+    <div class="foot">
+      <p><strong>Patna Zoo</strong><br>Sanjay Gandhi Biological Park, Patna, Bihar</p>
+      <p>This is an unofficial project website. For tickets and notices, use the
+      <a href="https://patnazoo.bihar.gov.in">official zoo website</a>.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

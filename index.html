@@ -1,157 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Patna Zoo</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2&display=swap">
-
-    <link rel="stylesheet" href="css/zoo.css">
-    <style>
-        /* CSS RESET  */
-        body {
-            margin: 0px;
-            padding: 0px;
-            background: url('images/elephant-111695.jpg');
-            color: rgb(0, 0, 0);
-            font-family: 'Baloo Bhaijaan 2', cursive;
-            font-weight: bolder;
-        }
-
-        .left {
-            position: absolute;
-            left: 34px;
-            top: 18px;
-            /* border: 4px solid yellow; */
-            font-size: 41px;
-            color: rgb(8, 139, 8);
-            /* background-color: rgb(201, 172, 145); */
-        }
-
-        .left:hover {
-            color: white;
-            text-decoration: underline;
-        }
-
-        .mid {
-            display: block;
-            /* border: 4px solid yellow; */
-            width: 41%;
-            margin: 18px 452px;
-            /* background-color: rgb(201, 172, 145); */
-            /* text-align: center; */
-        }
-
-        .search {
-            position: absolute;
-            right: 34px;
-            top: 34px;
-            color: rgb(8, 139, 8);
-            cursor: pointer;
-        }
-
-        .search:hover {
-            color: rgb(5, 100, 5);
-        }
-
-
-        .navbar li {
-            display: inline-block;
-            font-size: 20px;
-        }
-
-        .navbar li a {
-            color: rgb(8, 139, 8);
-            text-decoration: none;
-            padding: 0px 13.6px;
-        }
-        
-        .navbar li a:hover,
-        .navbar li a:active {
-            color: white;
-            text-decoration: underline;
-        }
-        
-        .container {
-            border: 4px solid yellow;
-            margin: 106px 80px;
-            padding: 75px;
-            width: 33%;
-            border-radius: 28px;
-        }
-        
-        .form-group input {
-            font-family: 'Baloo Bhai', cursive;
-            text-align: center;
-            display: block;
-            width: 508px;
-            padding: 1px;
-            border: 2px solid rgb(255, 254, 254);
-            margin: 11px auto;
-            font-size: 25px;
-            border-radius: 8px;
-        }
-        
-        .container button {
-            display: block;
-            width: 102%;
-            margin: 31px auto;
-        }
-        
-        h1 {
-            text-align: center;
-            font-family: 'Baloo Bhai', cursive;
-            color: rgb(8, 139, 8);
-        }
-        </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patna Zoo | Plan your visit</title>
+  <meta name="description" content="Animals, gardens and visit information for Patna Zoo.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&amp;family=Mukta:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="zoo.css">
 </head>
-
 <body>
-    <header class="top">
-        <!-- LEFT box for logo -->
-        <div class="left">
-            <!-- <img src="images/logo-plate-pointer-zoo-animals-text-minimalist-style-cartoon-flat-raster-illustration-173795723.jpg" alt=""> -->
-            Patna Zoo
-        </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="index.html">Patna Zoo</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="about.html">About</a></li><li><a href="animals.html">Animals</a></li><li><a href="plants.html">Plants</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact us</a></li></ul></nav>
+    <form class="search" role="search">
+      <label class="sr" for="search">Search this site</label>
+      <input type="search" id="search" placeholder="Search animals, pages" autocomplete="off">
+      <ul id="results" hidden></ul>
+    </form>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div>
+        <h1>Welcome to Patna Zoo</h1>
+        <p>A zoo and botanical garden in the middle of the city, home to rhinos, tigers, gharials and hundreds of kinds of plants.</p>
+        <a class="btn" href="#plan">Plan your visit</a>
+        <a class="btn ghost" href="animals.html">See the animals</a>
+      </div>
+    </section>
 
-        <!-- MID box for navbar -->
-        <div class="mid">
-            <ul class="navbar">
-                <li><a href="#" class="ative">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Animals</a></li>
-                <li><a href="#">Plants</a></li>
-                <li><a href="#">Gallery</a></li>
-                <li><a href="#">Contact Us</a></li>
-            </ul>
+    <section class="facts" aria-label="The zoo in numbers">
+      <p><b>1973</b> opened as a zoo</p>
+      <p><b>153</b> acres</p>
+      <p><b>800+</b> animals</p>
+      <p><b>300+</b> plant species</p>
+    </section>
 
-        </div>
+    <section class="wrap split">
+      <figure><img src="jpg.webp" alt="Green Patna Zoo sign above a tiled roof, under trees" width="1200" height="900"></figure>
+      <div>
+        <h2>Before you go</h2>
+        <dl>
+          <dt>Open</dt><dd>Tuesday to Sunday. Closed on Monday.</dd>
+          <dt>Visiting hours</dt><dd>9:00 am to 5:30 pm, last entry 5:00 pm. Hours change with the season.</dd>
+          <dt>Tickets</dt><dd>Adult &#8377;50, child &#8377;20 (check the current price at the counter).</dd>
+          <dt>Bring</dt><dd>Water and comfortable shoes. There is a lot of walking.</dd>
+        </dl>
+      </div>
+    </section>
 
-        <!-- RIGHT box for action -->
-        <div class="search">
-            <input type="text" name="Search" id="search" placeholder="Enter Your Search">&#128270
-
-        </div>
-    </header>
-    <div class="container">
-        <h1>WELCOME TO ZOO</h1>
-        <form action="noaction.php"></form>
-        <div class="form-group">
-            <input type="text" name="" placeholder="Enter Your Name">
-        </div>
-        <div class="form-group">
-            <input type="text" name="" placeholder="Enter Your Age">
-        </div>
-        <div class="form-group">
-            <input type="text" name="" placeholder="Enter Your Gender">
-        </div>
-        <div class="form-group">
-            <input type="text" name="" placeholder="Enter Your Email">
-        </div>
-        <button class="btn">Submit</button>
+    <section class="wrap" id="plan">
+      <h2>Plan your visit</h2>
+      <p>Fill in your details to see an estimated ticket total. This form is a demo: nothing is sent or saved.</p>
+      <form id="planner" class="card">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Age<input name="age" type="number" min="1" max="120" required></label>
+        <label>Gender<select name="gender"><option>Prefer not to say</option><option>Female</option><option>Male</option><option>Other</option></select></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required></label>
+        <label>Adults<input name="adults" type="number" min="0" max="50" value="1" required></label>
+        <label>Children<input name="children" type="number" min="0" max="50" value="0" required></label>
+        <label class="full">Visit date<input name="date" type="date" required></label>
+        <button class="btn full">Show my visit summary</button>
+        <output class="full" aria-live="polite"></output>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <div class="herd" aria-hidden="true"></div>
+    <div class="foot">
+      <p><strong>Patna Zoo</strong><br>Sanjay Gandhi Biological Park, Patna, Bihar</p>
+      <p>This is an unofficial project website. For tickets and notices, use the
+      <a href="https://patnazoo.bihar.gov.in">official zoo website</a>.</p>
     </div>
+  </footer>
+  <script src="script.js"></script>
 </body>
-
 </html>
